@@ -7,20 +7,21 @@ website:
   navbar:
     left:
       - href: index.qmd
-        text: Home
+        text: The Main Page of the Website
       - projects.qmd
+      - funfacts.qmd
     tools:
       - icon: twitter
         href: https://github.com/rl1202/thebestpossiblewebsitenameavailable.git
       - icon: github
-        href: https://github.com/YOURUSERNAME/YOURREPO
+        href: https://github.com/rl1202/thebestpossiblewebsitenameavailable
   page-footer:
     right: "Built with [Quarto](https://quarto.org/)"
     left: "&copy; Copyright 2023, ROBERT LEMAY"
 
 format:
   html:
-    theme: cerulean
+    theme: united
     toc: true
 
 editor: source

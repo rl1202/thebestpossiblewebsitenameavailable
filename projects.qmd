@@ -1,9 +1,15 @@
 ---
-title: "Projects"
+title: "A Comprehensive List of Projects that I have Undertaken"
 ---
 
 ## Project 1
 
+The Best Possible Website Name Available - This project will serve as storage for text that describes me and my education and experience. It will be updated once every 10 to 15 years.
+
 ## Project 2
 
+TBD
+
 ## Project 3
+
+TBD

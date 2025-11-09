@@ -1,19 +1,27 @@
 ---
-title: "About Me"
+title: "A Little Bit of Information About Myself"
 about:
   id: me
   template: broadside
-  image: img/profile.png
+  image: img/websitephotograph.png
 ---
 
 :::{#me}
 
+Welcome to this site, here you will find (in order), my goals, my education, and my experience doing things that I've decided are worth mentioning. Outside of these things, you will not find anything on this particular page other than an encouragement to continue coming back. On other pages, you'll find a list of projects, as well as some fun facts.
+
 ## Goals
+
+I aspire to be a hero with a website, and so far I have achieved half of that goal by making this project.
 
 ## Education
 
+I am a student at the University of New Hampshire.
+
 ## Experience
+
+I have experience lifting garbage and saving trees.
 
 :::
 
-Thanks for checking out my web site!
+Please continue coming to this address for more information about me.
